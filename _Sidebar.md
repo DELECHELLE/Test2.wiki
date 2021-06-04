@@ -1,2 +1,2 @@
-Exercice 1
-Exercice 2
+1. Exercice 1
+2. Exercice 2
